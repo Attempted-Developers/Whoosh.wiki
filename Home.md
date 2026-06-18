@@ -1,4 +1,5 @@
-# <img width="451" height="163" alt="Whoosh" src="https://github.com/user-attachments/assets/6aa801ac-4e40-4118-b8a6-c9dfdb84632e" />
+# <img width="1271" height="200" alt="Group 1" src="https://github.com/user-attachments/assets/1fe8320b-7be0-44cd-b387-c79a6cb47a7d" />
+
 > [!NOTE]
 > This wiki is not finished
 
