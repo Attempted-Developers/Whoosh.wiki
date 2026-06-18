@@ -1,5 +1,3 @@
-# Supported Devices & OS
-
 > [!WARNING]
 > This list is hypothetical. No build exists yet. Some OS versions might not be supported during development.
 
