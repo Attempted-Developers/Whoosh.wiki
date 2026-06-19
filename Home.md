@@ -22,4 +22,4 @@ Welcome to the **Whoosh** Wiki! Everything about troubleshooting and documentati
 - [How to customize your profile]()
 
 ## Documentation
-- [Supported Devices & OS]()
+- [Supported Devices & OS](https://github.com/ccxrmo/Whoosh/wiki/Supported-Devices-&-OS)
