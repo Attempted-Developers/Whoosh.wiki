@@ -1,4 +1,4 @@
-<img width="1271" height="200" alt="Group 1" src="https://github.com/user-attachments/assets/1fe8320b-7be0-44cd-b387-c79a6cb47a7d" />
+<h1 align="center"><img width="771" height="136" alt="Group 1" src="https://github.com/user-attachments/assets/1fe8320b-7be0-44cd-b387-c79a6cb47a7d" /></h1>
 
 > [!NOTE]
 > This wiki is not finished
