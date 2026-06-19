@@ -1,4 +1,4 @@
-# <img width="1271" height="200" alt="Group 1" src="https://github.com/user-attachments/assets/1fe8320b-7be0-44cd-b387-c79a6cb47a7d" />
+<img width="1271" height="200" alt="Group 1" src="https://github.com/user-attachments/assets/1fe8320b-7be0-44cd-b387-c79a6cb47a7d" />
 
 > [!NOTE]
 > This wiki is not finished
@@ -7,4 +7,19 @@ Welcome to the **Whoosh** Wiki! Everything about troubleshooting and documentati
 
 ***
 
+# Index
+> [!TIP]
+> Use Ctrl + G to search what you're looking for
 
+## Overview
+- [What is Whoosh?]()
+- [Whoosh App Overview]()
+- [Changelog]()
+
+## Setup & Guides
+- [Get Started]()
+- [How to make an account]()
+- [How to customize your profile]()
+
+## Documentation
+- [Supported Devices & OS]()
