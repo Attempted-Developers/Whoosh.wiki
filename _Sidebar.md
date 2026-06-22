@@ -10,3 +10,4 @@
 
 ## Documentation
 - [Supported Devices & OS](https://github.com/ccxrmo/Whoosh/wiki/Supported-Devices-&-OS)
+
