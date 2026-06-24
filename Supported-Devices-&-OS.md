@@ -37,6 +37,25 @@ For **Android** we planned to support almost every version from <mark>Gingerbrea
 
 ## iOS
 ### Supported OS
+| iOS Version | Is        | Whoosh Download |
+|-------------|-----------|-----------------|
+| iOS 3       | ?         | -               |
+| iOS 4       | ?         | -               |
+| iOS 5       | ?         | -               |
+| iOS 6       | Supported | -               |
+| iOS 7       | Supported | -               |
+| iOS 8       | Supported | -               |
+| iOS 9       | Supported | -               |
+| iOS 10      | Supported | -               |
+| iOS 11      | Supported | -               |
+| iOS 12      | Supported | -               |
+| iOS 13      | Supported | -               |
+| iOS 14      | Supported | -               |
+| iOS 15      | Supported | -               |
+| iOS 16      | Supported | -               |
+| iOS 17      | Supported | -               |
+| iOS 18      | Supported | -               |
+| iOS 26      | Supported | -               |
 
 ## Java Based Devices
 
