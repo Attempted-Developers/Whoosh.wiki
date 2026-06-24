@@ -12,14 +12,15 @@ Welcome to the **Whoosh** Wiki! Everything about troubleshooting and documentati
 > Use Ctrl + G to search what you're looking for
 
 ## Overview
-- [What is Whoosh?]()
-- [Whoosh App Overview]()
+- [What is Whoosh?](https://github.com/ccxrmo/Whoosh/wiki/Overview)
 - [Changelog]()
 
 ## Setup & Guides
-- [Get Started]()
-- [How to make an account]()
-- [How to customize your profile]()
+*Nothing here yet.*
 
 ## Documentation
 - [Supported Devices & OS](https://github.com/ccxrmo/Whoosh/wiki/Supported-Devices-&-OS)
+
+## Dev Sessions
+- [24/06/2026 - Android]()
+
