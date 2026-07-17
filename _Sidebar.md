@@ -8,6 +8,6 @@
 ## Documentation
 - [Supported Devices & OS](https://github.com/ccxrmo/Whoosh/wiki/Supported-Devices-&-OS)
 
-## Dev Sessions
-- [24/06/2026 - Android]()
+## Updates - Dev Sessions
+- [About Whoosh's Development - 17/07/2026]()
 
