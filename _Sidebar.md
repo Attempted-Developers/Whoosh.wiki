@@ -9,5 +9,5 @@
 - [Supported Devices & OS](https://github.com/ccxrmo/Whoosh/wiki/Supported-Devices-&-OS)
 
 ## Updates - Dev Sessions
-- [About Whoosh's Development - 17/07/2026]()
+- [About Whoosh - 17/07/2026](https://github.com/ccxrmo/Whoosh/wiki/About-Whoosh-%E2%80%90-17th-July-2026)
 
