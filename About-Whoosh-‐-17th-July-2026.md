@@ -4,11 +4,12 @@
 
 ### Changes
 
-In the following period → From: ***17/07/2026*** To: ***24/07/2026*** 
+In the following period → From: ***17/07/2026***
 The following changes will be made:
 
 - The **Github Repository for Whoosh** will be moved to our new organization: **[Attempted Developers]()**. 
 - We're going to open **[whoosh.net](https://whoosh.net)**  
+- The Web Version for Whoosh might be available soon in Winter 2026 / Spring 2027
   
 Thanks for your patience and support,  
 **astrxbe** <sub>from Attempted Developers</sub>
